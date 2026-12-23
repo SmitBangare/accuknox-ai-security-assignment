@@ -1,0 +1,38 @@
+Sample outputs from real runs of the Assignment 1 scripts
+==========================================================
+
+1.1  python code/books_api_sqlite.py   (Open Library, query "python", limit 10)
+--------------------------------------------------------------------------------
+Fetched 10 books from the API.
+Inserted 10 new rows, 0 duplicates skipped.
+
+Title                                                   Author                       Year
+--------------------------------------------------------------------------------------------
+Programming Python                                      Mark Lutz                    1996
+Python                                                  Mark Lutz                    1998
+Learning Python                                         Mark Lutz, David Ascher      1999
+Python Cookbook                                         Alex Martelli, David Ascher  2002
+Think Python                                            Allen B. Downey              2009
+Python For Data Analysis                                Wes McKinney                 2012
+Black Hat Python                                        Justin Seitz, Tim Arnold     2014
+Automate the Boring Stuff with Python                   Al Sweigart                  2015
+Fluent Python                                           Luciano Ramalho              2015
+Core Python Programming                                 R. Nageswara Rao             2016
+
+Second run: inserted 0 new rows, 10 duplicates skipped.
+The API timed out once during testing. The script gave a clean error
+message. A retry is the improvement I would add next.
+
+1.2  python code/student_scores_chart.py   (sample fallback data)
+------------------------------------------------------------------
+Source: SAMPLE (fallback) | Students: 10
+Average score: 79.20 | Median: 80.5 | Highest: 95 | Lowest: 59
+Bar chart saved to outputs/student_scores.png
+
+1.3  python code/csv_to_sqlite.py code/users.csv
+-------------------------------------------------
+Sample users.csv has 9 rows on purpose: 6 valid users, 1 duplicate
+email, 1 bad email, 1 missing name.
+
+Read 9 rows: 6 inserted, 1 duplicates skipped, 2 invalid skipped.
+The table then has exactly the 6 valid users. Running again inserts 0.
